@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Interim Transcript</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 12mm;
+      background-color: #ffffff;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: "Times New Roman", Times, serif;
+      color: #000;
+      margin: 0;
+      padding: 0;
+      font-size: 10pt;
+      line-height: 1.2;
+    }
+
+    .header-container {
+      display: table;
+      width: 100%;
+      margin-bottom: 5px;
+    }
+
+    .logo-area {
+      display: table-cell;
+      vertical-align: top;
+      width: 45%;
+    }
+
+    .title-box {
+      display: table-cell;
+      vertical-align: top;
+      text-align: center;
+      width: 40%;
+      padding-top: 15px;
+    }
+
+    .page-num {
+      display: table-cell;
+      vertical-align: top;
+      text-align: right;
+      width: 15%;
+      font-family: Arial, sans-serif;
+      font-size: 9pt;
+      padding-top: 15px;
+    }
+
+    .logo-table {
+      border-collapse: collapse;
+    }
+    
+    .logo-table td {
+      border: none;
+      padding: 0;
+      vertical-align: middle;
+    }
+
+    .shield-svg {
+      width: 50px;
+      height: 55px;
+    }
+
+    .logo-text-group {
+      font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+      padding-left: 10px;
+    }
+
+    .logo-text-the {
+      font-family: "Times New Roman", Times, serif;
+      font-style: italic;
+      font-size: 13pt;
+      color: #1a1a1a;
+      display: block;
+      line-height: 1;
+    }
+
+    .logo-text-main {
+      font-weight: 900;
+      font-size: 16pt;
+      color: #1a1a1a;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      line-height: 0.95;
+      display: block;
+    }
+
+    .sub-logo-text {
+      font-family: Arial, sans-serif;
+      font-size: 10pt;
+      font-weight: bold;
+      margin-top: 4px;
+      color: #000;
+    }
+
+    .title-box h1 {
+      font-family: "Times New Roman", Times, serif;
+      color: #000080;
+      font-size: 20pt;
+      font-weight: bold;
+      margin: 0;
+    }
+
+    .system-info {
+      text-align: right;
+      font-family: Arial, sans-serif;
+      font-size: 9pt;
+      margin-top: 5px;
+      margin-bottom: 5px;
+    }
+
+    hr.top-divider {
+      border: none;
+      border-top: 1px solid #777;
+      margin: 4px 0 12px 0;
+    }
+
+    .info-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 15px;
+      font-family: Arial, sans-serif;
+      font-size: 9.5pt;
+    }
+
+    .info-table td {
+      padding: 2px 0;
+      vertical-align: top;
+    }
+
+    .info-table td.label {
+      width: 180px;
+      color: #222;
+    }
+
+    .info-table td.value {
+      font-weight: bold;
+      color: #000;
+    }
+
+    .section-header {
+      font-family: Arial, sans-serif;
+      font-size: 13pt;
+      font-weight: bold;
+      margin: 15px 0 6px 0;
+      color: #000;
+    }
+
+    .semester-title {
+      font-family: "Times New Roman", Times, serif;
+      color: #000080;
+      font-size: 13pt;
+      font-weight: bold;
+      background-color: #f4f4f6;
+      padding: 3px 6px;
+      border: 1px solid #a6a6a6;
+      border-bottom: none;
+      display: block;
+    }
+
+    table.transcript-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-family: Arial, sans-serif;
+      font-size: 8.5pt;
+      margin-bottom: 15px;
+      page-break-inside: avoid;
+    }
+
+    table.transcript-table th, 
+    table.transcript-table td {
+      border: 1px solid #a6a6a6;
+      padding: 4px 3px;
+      text-align: center;
+    }
+
+    table.transcript-table th {
+      background-color: #fffde7;
+      color: #800000;
+      font-weight: bold;
+      font-size: 8.5pt;
+    }
+
+    table.transcript-table td.left-align {
+      text-align: left;
+    }
+
+    .assessment-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .assessment-table td {
+      border: none !important;
+      padding: 1px 2px !important;
+      text-align: left !important;
+      font-size: 8pt;
+    }
+
+    .assessment-table td.mark {
+      text-align: right !important;
+    }
+
+    .resit-text {
+      color: #000080;
+      font-style: italic;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <div class="header-container">
+    <div class="logo-area">
+      <table class="logo-table">
+        <tr>
+          <td>
+            <!-- Vector Shield Logo matching the requested image -->
+            <svg class="shield-svg" viewBox="0 0 100 110" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <clipPath id="shield-clip">
+                  <path d="M 50,5 C 75,5 95,15 95,40 C 95,80 50,105 50,105 C 50,105 5,80 5,40 C 5,15 25,5 50,5 Z" />
+                </clipPath>
+              </defs>
+              <g clip-path="url(#shield-clip)">
+                <!-- Left Half: Union Jack (UK Flag) -->
+                <rect x="0" y="0" width="50" height="110" fill="#012169" />
+                <!-- White Diagonals -->
+                <line x1="0" y1="0" x2="50" y2="110" stroke="#ffffff" stroke-width="14" />
+                <line x1="0" y1="110" x2="50" y2="0" stroke="#ffffff" stroke-width="14" />
+                <!-- Red Diagonals -->
+                <line x1="0" y1="0" x2="50" y2="110" stroke="#C8102E" stroke-width="4" />
+                <line x1="0" y1="110" x2="50" y2="0" stroke="#C8102E" stroke-width="4" />
+                <!-- White Cross -->
+                <line x1="25" y1="0" x2="25" y2="110" stroke="#ffffff" stroke-width="18" />
+                <line x1="0" y1="55" x2="50" y2="55" stroke="#ffffff" stroke-width="18" />
+                <!-- Red Cross -->
+                <line x1="25" y1="0" x2="25" y2="110" stroke="#C8102E" stroke-width="10" />
+                <line x1="0" y1="55" x2="50" y2="55" stroke="#C8102E" stroke-width="10" />
+
+                <!-- Right Half: Egypt Flag Horizontal Stripes -->
+                <rect x="50" y="0" width="50" height="36.6" fill="#E52521" />
+                <rect x="50" y="36.6" width="50" height="36.6" fill="#FFFFFF" />
+                <rect x="50" y="73.2" width="50" height="36.8" fill="#1A1A1A" />
+                <!-- Vertical Divider Line -->
+                <line x1="50" y1="0" x2="50" y2="110" stroke="#ffffff" stroke-width="1" />
+              </g>
+            </svg>
+          </td>
+          <td>
+            <div class="logo-text-group">
+              <span class="logo-text-the">The</span>
+              <span class="logo-text-main">BRITISH</span>
+              <span class="logo-text-main">UNIVERSITY</span>
+              <span class="logo-text-main" style="font-size: 11pt; font-weight: bold;">IN EGYPT</span>
+            </div>
+          </td>
+        </tr>
+      </table>
+      <div class="sub-logo-text">British University in Egypt</div>
+    </div>
+
+    <div class="title-box">
+      <h1>Interim Transcript</h1>
+    </div>
+    
+    <div class="page-num">
+      (1/4)
+    </div>
+  </div>
+
+  <div class="system-info">
+    Ibn Al-Haitham Students Information System, 20/7/2026 - 15:41
+  </div>
+
+  <hr class="top-divider">
+
+  <!-- Student Info -->
+  <table class="info-table">
+    <tr>
+      <td class="label">Student ID</td>
+      <td class="value">: 242930</td>
+    </tr>
+    <tr>
+      <td class="label">Student Name</td>
+      <td class="value">: Jana Sherif Hamed Ibrahim ElSanan</td>
+    </tr>
+    <tr>
+      <td class="label">Birth Date</td>
+      <td class="value">: 09/09/2005</td>
+    </tr>
+    <tr>
+      <td class="label">Nationality</td>
+      <td class="value">: Egypt</td>
+    </tr>
+    <tr>
+      <td class="label">Faculty</td>
+      <td class="value">: Faculty of Communication and Mass Media</td>
+    </tr>
+    <tr>
+      <td class="label">Award Programme</td>
+      <td class="value">: Communication and Mass Media</td>
+    </tr>
+    <tr>
+      <td class="label">Marking/Classification Scale</td>
+      <td class="value">: UK</td>
+    </tr>
+    <tr>
+      <td class="label">Awarded Degree</td>
+      <td class="value">: UK</td>
+    </tr>
+    <tr>
+      <td class="label">Current Academic Standing</td>
+      <td class="value">: In Progress</td>
+    </tr>
+  </table>
+
+  <div class="section-header">
+    Degree Year Two 2025-2026
+  </div>
+
+  <!-- Semester 1 -->
+  <div class="semester-title">Semester 1</div>
+  <table class="transcript-table">
+    <thead>
+      <tr>
+        <th style="width: 8%;">Module Code</th>
+        <th style="width: 25%;">Module Name</th>
+        <th style="width: 6%;">Module Level</th>
+        <th style="width: 6%;">Module Credit</th>
+        <th style="width: 23%;">Assessments</th>
+        <th style="width: 7%;">Student Mark</th>
+        <th style="width: 6%;">Grade</th>
+        <th style="width: 9%;">Compensation Marks</th>
+        <th style="width: 4%;">P/F</th>
+        <th style="width: 6%;">Credit Award</th>
+        <th style="width: 6%;">Attempts</th>
+        <th style="width: 5%;">Status</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>25FMS05I</td>
+        <td class="left-align">History of International Cinema</td>
+        <td>I</td>
+        <td>10</td>
+        <td>
+          <table class="assessment-table">
+            <tr><td>Unseen Exam</td><td class="mark">55</td></tr>
+            <tr><td>Essay</td><td class="mark">55</td></tr>
+          </table>
+        </td>
+        <td>55</td>
+        <td>C</td>
+        <td></td>
+        <td>P</td>
+        <td>10</td>
+        <td>1</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>25FMS04I</td>
+        <td class="left-align">Video production</td>
+        <td>I</td>
+        <td>10</td>
+        <td>
+          <table class="assessment-table">
+            <tr><td>Unseen Exam</td><td class="mark">43</td></tr>
+            <tr><td>Group Project</td><td class="mark">53</td></tr>
+          </table>
+        </td>
+        <td>49</td>
+        <td>D+</td>
+        <td></td>
+        <td>P</td>
+        <td>10</td>
+        <td>1</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>25FMS08I</td>
+        <td class="left-align">Screen Writing</td>
+        <td>I</td>
+        <td>20</td>
+        <td>
+          <table class="assessment-table">
+            <tr><td>Unseen Exam</td><td class="mark">30</td></tr>
+            <tr><td>Essay</td><td class="mark">53</td></tr>
+          </table>
+        </td>
+        <td>44</td>
+        <td>D</td>
+        <td></td>
+        <td>P</td>
+        <td>20</td>
+        <td>1</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>25FMS03I</td>
+        <td class="left-align">Cinematography</td>
+        <td>I</td>
+        <td>10</td>
+        <td>
+          <table class="assessment-table">
+            <tr><td>Unseen Exam</td><td class="mark">69</td></tr>
+            <tr><td>Individual Project</td><td class="mark">26</td></tr>
+          </table>
+        </td>
+        <td>43</td>
+        <td>D-</td>
+        <td></td>
+        <td>P</td>
+        <td>10</td>
+        <td>1</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>25FMS02I</td>
+        <td class="left-align">Digital Editing</td>
+        <td>I</td>
+        <td>10</td>
+        <td>
+          <table class="assessment-table">
+            <tr><td>Unseen Exam</td><td class="mark">48</td></tr>
+            <tr><td>Des Proj1</td><td class="mark">38</td></tr>
+          </table>
+        </td>
+        <td>42</td>
+        <td>D-</td>
+        <td></td>
+        <td>P</td>
+        <td>10</td>
+        <td>1</td>
+        <td class="resit-text">IP</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- Semester 2 -->
+  <div class="semester-title">Semester 2</div>
+  <table class="transcript-table">
+    <thead>
+      <tr>
+        <th style="width: 8%;">Module Code</th>
+        <th style="width: 25%;">Module Name</th>
+        <th style="width: 6%;">Module Level</th>
+        <th style="width: 6%;">Module Credit</th>
+        <th style="width: 23%;">Assessments</th>
+        <th style="width: 7%;">Student Mark</th>
+        <th style="width: 6%;">Grade</th>
+        <th style="width: 9%;">Compensation Marks</th>
+        <th style="width: 4%;">P/F</th>
+        <th style="width: 6%;">Credit Award</th>
+        <th style="width: 6%;">Attempts</th>
+        <th style="width: 5%;">Status</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>25FMS01I</td>
+        <td class="left-align">Film Production</td>
+        <td>I</td>
+        <td>20</td>
+        <td>
+          <table class="assessment-table">
+            <tr><td>Unseen Exam</td><td class="mark">51</td></tr>
+            <tr><td>Project</td><td class="mark">58</td></tr>
+          </table>
+        </td>
+        <td>55</td>
+        <td>C</td>
+        <td></td>
+        <td>P</td>
+        <td>20</td>
+        <td>1</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>25FMS10I</td>
+        <td class="left-align">Audio Production</td>
+        <td>I</td>
+        <td>10</td>
+        <td>
+          <table class="assessment-table">
+            <tr><td>Unseen Exam</td><td class="mark">50</td></tr>
+            <tr><td>Presentation</td><td class="mark">58</td></tr>
+          </table>
+        </td>
+        <td>55</td>
+        <td>C</td>
+        <td></td>
+        <td>P</td>
+        <td>10</td>
+        <td>1</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>25FMS14I</td>
+        <td class="left-align">Media Audience Analysis</td>
+        <td>I</td>
+        <td>10</td>
+        <td>
+          <table class="assessment-table">
+            <tr><td>Unseen Exam</td><td class="mark">53</td></tr>
+            <tr><td>Presentation</td><td class="mark">55</td></tr>
+          </table>
+        </td>
+        <td>54</td>
+        <td>C</td>
+        <td></td>
+        <td>P</td>
+        <td>10</td>
+        <td>1</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>25FMS11I</td>
+        <td class="left-align">Film History Theory</td>
+        <td>I</td>
+        <td>10</td>
+        <td>
+          <table class="assessment-table">
+            <tr><td>Unseen Exam</td><td class="mark">49</td></tr>
+            <tr><td>Project</td><td class="mark">55</td></tr>
+          </table>
+        </td>
+        <td>53</td>
+        <td>C-</td>
+        <td></td>
+        <td>P</td>
+        <td>10</td>
+        <td>1</td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+
+</body>
+</html>
